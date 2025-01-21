@@ -2,6 +2,6 @@
 
 ## まずは見てほしいページ群
 
-[開発コンテナの説明](about_devenvironment/about_devcontainer)
+[開発コンテナの説明](about_devcontainer)
 
-[環境の開き方](about_devenvironment/open_env)
+[環境の開き方](open_env)
